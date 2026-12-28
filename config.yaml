@@ -1,0 +1,18 @@
+deteccion:
+  ventana_segundos: 3.0          # ventana temporal deslizante
+  fps_objetivo: 15               # submuestreo para no saturar CPU
+  umbral_frames_positivos: 0.7   # 70% de frames positivos en la ventana
+  cooldown_segundos: 30          # no repetir alerta por la misma fuente
+
+distancias:
+  umbral_muneca_cuello: 0.35     # normalizado por distancia hombros
+  umbral_velocidad: 0.02         # magnitud mínima de movimiento vertical
+  visibilidad_minima: 0.5        # confianza mínima de landmarks
+
+alertas:
+  guardar_eventos: true
+  ruta_eventos: "data/eventos.csv"
+  sonido: true
+  frecuencia_hz: 1200
+  duracion_ms: 400
+  duracion_banner_segundos: 4
